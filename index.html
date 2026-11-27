@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111326">
+  <meta name="description" content="Tu espacio personal para organizar y escuchar música.">
+  <title>Curuxa MP3 · Tu música, a tu manera</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/curuxa-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Curuxa MP3, inicio">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+        <span class="brand-name">curuxa<span>mp3</span></span>
+      </a>
+      <p class="side-label">TU ESPACIO</p>
+      <nav class="side-nav">
+        <a class="nav-link active" href="#inicio"><span class="nav-icon">⌂</span> Inicio</a>
+        <a class="nav-link" href="#biblioteca"><span class="nav-icon">♫</span> Biblioteca</a>
+        <a class="nav-link" href="#descargas"><span class="nav-icon">↓</span> Descargas</a>
+      </nav>
+      <div class="sidebar-note">
+        <span class="note-orb" aria-hidden="true">✦</span>
+        <p>Tu música,<br><strong>a tu manera.</strong></p>
+      </div>
+      <div class="sidebar-footer"><span class="status-dot"></span> Tu espacio personal</div>
+    </aside>
+
+    <main id="inicio" class="main-content">
+      <header class="topbar">
+        <button class="mobile-brand" aria-label="Curuxa MP3"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span class="brand-name">curuxa<span>mp3</span></span></button>
+        <span class="topbar-caption">TU MÚSICA, A TU MANERA</span>
+        <button class="avatar" aria-label="Perfil personal">C</button>
+      </header>
+
+      <section class="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> BIENVENIDO A TU ESPACIO</p>
+          <h1 id="welcome-title">La música que te<br class="desktop-break"> acompaña, <em>más cerca.</em></h1>
+          <p class="welcome-subtitle">Organiza tus enlaces y disfruta de tus archivos de audio en un solo lugar.</p>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="art-glow"></div><div class="art-disc"><div class="disc-groove"></div><div class="disc-groove groove-two"></div><div class="disc-center"><span class="mini-mark">✦</span></div></div>
+          <span class="art-spark spark-one">✦</span><span class="art-spark spark-two">·</span>
+        </div>
+      </section>
+
+      <section class="link-card" aria-labelledby="link-title">
+        <div class="card-heading">
+          <div class="heading-icon" aria-hidden="true">↗</div>
+          <div><p class="eyebrow">EMPIEZA POR AQUÍ</p><h2 id="link-title">Añade un enlace de audio</h2></div>
+        </div>
+        <p class="card-description">Pega un enlace directo a un archivo de audio para comprobar si es compatible.</p>
+        <form id="link-form" class="link-form" novalidate>
+          <label class="sr-only" for="audio-url">Enlace de audio</label>
+          <span class="input-icon" aria-hidden="true">⌁</span>
+          <input id="audio-url" name="audio-url" type="url" inputmode="url" placeholder="https://ejemplo.com/mi-audio.mp3" autocomplete="url">
+          <button class="primary-button" type="submit"><span>Comprobar enlace</span><span aria-hidden="true">→</span></button>
+        </form>
+        <p id="link-feedback" class="feedback" role="status" aria-live="polite">Por ahora se admiten enlaces directos a archivos MP3, M4A, AAC, OGG, WAV y FLAC.</p>
+      </section>
+
+      <div class="section-grid">
+        <section id="biblioteca" class="content-card library-card" aria-labelledby="library-title">
+          <div class="section-heading"><div><p class="eyebrow">TU COLECCIÓN</p><h2 id="library-title">Biblioteca musical</h2></div><span class="section-count">0 pistas</span></div>
+          <div class="empty-state">
+            <div class="empty-art library-art" aria-hidden="true"><span class="art-note note-a">♪</span><span class="art-note note-b">♫</span><span class="art-ring"></span><span class="art-base"></span></div>
+            <h3>Tu música empieza aquí</h3>
+            <p>Añade archivos de audio para crear tu colección personal.</p>
+            <button class="text-button" type="button" data-focus-url>+ Añadir un enlace</button>
+          </div>
+        </section>
+
+        <section id="descargas" class="content-card downloads-card" aria-labelledby="downloads-title">
+          <div class="section-heading"><div><p class="eyebrow">LISTO PARA ESCUCHAR</p><h2 id="downloads-title">Descargas</h2></div><span class="download-symbol" aria-hidden="true">↓</span></div>
+          <div class="empty-state download-empty">
+            <div class="empty-art download-art" aria-hidden="true"><span class="download-tray"></span><span class="download-arrow">↓</span><span class="download-spark">✦</span></div>
+            <h3>Todo tranquilo por aquí</h3>
+            <p>Tus archivos guardados aparecerán en esta sección.</p>
+          </div>
+        </section>
+      </div>
+      <footer class="page-footer"><span>CURUXA MP3</span><span>Hecho para escuchar a tu ritmo <span class="footer-heart">♥</span></span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Navegación móvil"><a class="active" href="#inicio"><span>⌂</span>Inicio</a><a href="#biblioteca"><span>♫</span>Biblioteca</a><a href="#descargas"><span>↓</span>Descargas</a></nav>
+</body>
+</html>

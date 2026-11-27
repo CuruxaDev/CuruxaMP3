@@ -1,0 +1,20 @@
+{
+  "name": "Curuxa MP3",
+  "short_name": "Curuxa MP3",
+  "description": "Tu espacio personal para organizar y escuchar música.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#111326",
+  "background_color": "#111326",
+  "icons": [
+    {
+      "src": "assets/curuxa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
